@@ -194,6 +194,12 @@ Here is exactly how your privacy and security are protected:
 4. **Private Map Tiles**:
    - The bundled Lovelace card renders OpenStreetMap tiles with `strict-origin-when-cross-origin` referrer policy. No private tokens, Home Assistant URLs, or personal identities are ever sent to map tile providers.
 
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, open **Cari Pasar Malam**, click the three-dot menu, and select **Delete**.
+2. Remove **Cari Pasar Malam** from Marketplace / HACS (or delete `custom_components/caripasarmalam`).
+3. Restart Home Assistant.
+
 ## 📜 Credits & License
 
 * Data source: **[CariPasarMalam](https://pasarmalam.app)** by [@muazhazali](https://github.com/muazhazali/caripasarmalam).
