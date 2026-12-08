@@ -1,6 +1,9 @@
 {
   "domain": "caripasarmalam",
   "name": "Cari Pasar Malam",
+  "categories": [
+    "local_services"
+  ],
   "codeowners": [
     "@zubir2k"
   ],
@@ -20,5 +23,5 @@
     "python-caripasarmalam>=0.1.0"
   ],
   "single_config_entry": true,
-  "version": "0.2.9"
+  "version": "0.2.10"
 }
