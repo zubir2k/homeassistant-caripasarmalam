@@ -144,14 +144,14 @@ Example response:
 
 ```yaml
 alias: "Pasar Malam Petang Ini Alert"
-trigger:
-  - platform: time
+triggers:
+  - trigger: time
     at: "16:30:00"
-condition:
+conditions:
   - condition: state
     entity_id: binary_sensor.pasarmalam_home_open_tonight
     state: "on"
-action:
+actions:
   - action: notify.notify
     data:
       title: "Jom Pergi Pasar Malam! 🍢"
@@ -164,12 +164,12 @@ action:
 
 ```yaml
 alias: "Pasar Malam 1 Jam Lagi Reminder"
-trigger:
-  - platform: calendar
+triggers:
+  - trigger: calendar
     event: start
     offset: "-01:00:00"
     entity_id: calendar.pasarmalam_home
-action:
+actions:
   - action: notify.notify
     data:
       title: "Pasar Malam Buka 1 Jam Lagi! 🍢"

@@ -3,5 +3,6 @@
   "homeassistant": "2024.11.0",
   "country": "MY",
   "zip_release": true,
-  "filename": "caripasarmalam.zip"
+  "filename": "caripasarmalam.zip",
+  "render_readme": true
 }
